@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f1f3f6"/>
+  <g transform="translate(300,300)">
+    <path d="M-120,-150 L-60,-180 a70,40 0 0 0 120,0 L120,-150 L170,-90 L120,-40 L120,180 L-120,180 L-120,-40 L-170,-90 Z"
+      fill="#0d7a4f" opacity="0.9"/>
+    <path d="M-120,-150 L-60,-180 a70,40 0 0 0 120,0 L120,-150 L170,-90 L120,-40 L120,180 L-120,180 L-120,-40 L-170,-90 Z"
+      fill="none" stroke="#ffffff" stroke-width="6" opacity="0.5"/>
+    <rect x="-24" y="-30" width="48" height="120" rx="6" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <text x="300" y="560" font-family="Segoe UI, sans-serif" font-size="24" fill="#94a3b8"
+    text-anchor="middle">FOTO DO PRODUTO</text>
+</svg>
